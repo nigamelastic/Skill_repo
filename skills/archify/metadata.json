@@ -1,0 +1,10 @@
+{
+  "version": "2.17.0-dev.1",
+  "organization": "tt-a1i",
+  "date": "December 2026",
+  "abstract": "Architecture, workflow, sequence, data-flow, and lifecycle diagrams as standalone HTML with inline SVG. Accepts a typed JSON spec or Mermaid. Validates, then delivers. MIT, based on Cocoon-AI/architecture-diagram-generator.",
+  "references": [
+    "https://github.com/tt-a1i/archify",
+    "https://tt-a1i.github.io/archify/skill-updates/archify/stable.json"
+  ]
+}

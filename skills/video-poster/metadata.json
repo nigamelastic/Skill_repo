@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "organization": "Skill_repo",
+  "date": "December 2026",
+  "abstract": "Local poster and short-loop video skill. One HTML file is a still and an MP4. Every visual property is a pure function of time. Renders PNG stills and MP4 with Firefox and ffmpeg. No webfonts, no network.",
+  "references": []
+}
